@@ -11,7 +11,7 @@ const QuickQuote = () => {
               <br />
               <br />
               <p>
-             <b> STEP 1. </b>  Send a few pictures of the damage you need repaired via text messaging, to <a href="sms:469-969-5119">469-969-5119.</a> Please include the year make and model of the vehicle.
+             <b> STEP 1. </b>  Send a few pictures of the damage you need repaired via text messaging, to <a href="sms:469-926-9783">469-926-9783.</a> Please include the year make and model of the vehicle.
               <br /><br />
               <b> STEP 2. </b>  Wait for us to send you a quote.
 

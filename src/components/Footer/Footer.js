@@ -10,12 +10,12 @@ const Footer = () => {
                     <h3 className='theme-color'>CONTACT US</h3>
                     <div className="contact-container">
                         <div className="mobile-footer">
-                            <a href="sms:469-969-5119"><img className="my-icons" src={require("../../images/text-icon.png")} alt='SMS message icon'/></a>
-                            <a href="tel:469-969-5119"><img className="my-icons" src={require("../../images/phone-icon.png")} alt='Phone icon'/></a>
+                            <a href="sms:469-926-9783"><img className="my-icons" src={require("../../images/text-icon.png")} alt='SMS message icon'/></a>
+                            <a href="tel:469-926-9783"><img className="my-icons" src={require("../../images/phone-icon.png")} alt='Phone icon'/></a>
                             {/* <a href="mailto:mobiledentandscratchrepair@yahoo.com"><img className="my-icons" src={require("../../images/email-icon.webp")} alt='Email icon'/></a> */}
                         </div>
                         <div className="desktop-footer">
-                        <p>CALL OR TEXT:  <b>469-969-5119</b></p>
+                        <p>CALL OR TEXT:  <b>469-926-9783</b></p>
                         </div>
                     </div>
                 </div>
