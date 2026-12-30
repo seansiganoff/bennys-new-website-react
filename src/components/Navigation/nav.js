@@ -75,7 +75,7 @@ const Nav = () => {
                         }
                     }}
                   >HOME</Link></motion.li>  
-                  <motion.li><Link onClick={closeMenu} to={'https://share.google/WKKwHT31rElqpxSKx'}
+                  <motion.li><Link onClick={closeMenu} to={'https://share.google/RE9uGPJVFYEln2wQp'}
                     initial={{y:80,opacity:0}}
                     animate={{y:0, opacity:1}}
                     transition={{delay: 0}}
