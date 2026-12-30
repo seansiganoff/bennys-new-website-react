@@ -1,72 +1,113 @@
+.about {
+    margin: 0px;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    padding: 4rem 3rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: linear-gradient(to top, rgb(255, 255, 255), rgba(168, 3, 3, 0.982), rgb(255, 255, 255));
+}
 
 
 
-.about-container {
+
+.about-us-text-container {
+    width: 45%;
+    margin: 3rem 1rem;
+    padding: 3rem 35px;
+    line-height: 29px;
+    background: rgba(255, 255, 255, 0.317);
+    box-shadow: 0px 0px 45px 2px rgba(0, 0, 0, 0.253);
+    border-radius: 30px;
+    border: 2px dotted rgb(203, 203, 203);
+}
+
+.about-why-us {
+    width: 30%;
+    padding: 1rem 7px 1rem 0px;
+    color: rgb(255, 255, 255);
+    border-radius: 30px;
+    margin-top: 3rem;
+    line-height: 40px;
+    
+}
+
+.about h2 {
+    color: rgb(255, 255, 255);
+}
+
+.about-us-text-container h5 {
+    margin-bottom: 2rem;
+}
+
+
+.about-us-text-container p {
+    margin: 0;
+    font-size: medium;
+    color: rgb(22, 22, 22);
+    word-break: keep-all;
+    padding-left: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+}
+
+
+.about-us-img-container {
+    width: 45%;
+}
+
+.about-us-img {
     width: 100%;
-    flex-direction: column;
+    
+}
+
+
+.about-us-text-container li {
+    list-style: inside;
+}
+.about-us-text-container h3 {
+    margin: 0;
+    display: flex;
+    color: rgb(11, 181, 211);
+    word-break: keep-all;
+    font-size: 4vh;
+    padding-top: 11%;
+    padding-bottom: 3%;
+    font-weight: 100;
+}
+
+.about-us-text-container h1 {
+    color: rgb(62, 59, 59);
+    margin-bottom: 3rem;
+    font-size: large;
+    padding: 2rem 2rem;
+}
+
+
+.logo-container {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    margin: 0;
+    justify-content: space-evenly;
+    box-shadow: 0px 0px 14px 1px rgb(0, 0, 0);
+}
+
+.logo-container img {
+    height: 20vw;
+    width: 27vw;
+    padding: 15px;
+    max-width: 200px;
+    max-height: 140px;
+    object-fit: contain;
+}
+
+
+.about-list-items {
     display: flex;
     align-items: center;
-    justify-content: center;
-    padding: 3rem 0;
-    background-color: rgb(243, 243, 243);
-    color: black;
-
-}
-
-.about-banner {
-    width: 80%;
-}
-
-.about-heading {
-    border: none;
-    font-weight: 600;
-    color: rgb(0, 0, 0);
-    margin: 0 auto;
-    word-break: keep-all;
-    text-align: center;
-    padding: 10px 0 3px 0;
-    transition: all 0.2s ease-in;
-    border-top: 2px solid rgb(236, 236, 236);
-    width: 100%;
-    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.555), rgb(255, 136, 0), rgba(255, 255, 255, 0.555));
-    font-size: 2VW;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    letter-spacing: 6vw;
-    border-top: rgb(189, 189, 189) solid 1px;
-    border-bottom: rgb(189, 189, 189) solid 1px;
-    box-shadow: 0px 0px 45px 2px rgba(0, 0, 0, 0.253);
-}
-
-
-
-.about-text-div {
-    width: 80%;
-    margin: 5px auto;
-    padding: 3rem 7px 3rem 7px;
-    transition: all 3s ease-in-out;
-    animation: 3s;
-    border-radius: 15px;
-}
-.about-text-div p {
-    padding: 0 7px;
-    font-size: large;
-}
-
-.about-close-btn {
-    padding: 1rem 2rem;
-    border-radius: 30px;
-}
-
-.lifetime-warranty-btn {
-    margin-top: 1rem;
-    width: 100%;
-    background-color: rgba(255, 136, 0, 0.676);
-    color: rgb(255, 255, 255);
-    border-radius: 15px;
-    margin-bottom: 1rem;
-    padding: 4px;
-    font-size: large;
-    box-shadow: 0px 0px 45px 2px rgba(0, 0, 0, 0.253);
+    text-align: left;
+    padding: 10px 0px;
 }
 
 
@@ -75,39 +116,77 @@
 
 
 
-@media only screen and (max-width: 1000px) {
-    .about-text-div, .about-banner {
-        width: 94%;
+
+
+@media only screen and (max-width: 1200px) {
+    .about {
+        display: block;
+        padding: 4rem 15px 5rem 15px;
     }
-    .about-text-div {
-        padding: 1rem 0px 0 0px;
+    .about-us-text-container {
+        width: 70%;
+        padding: 2rem 20px;
+        margin: 0px auto;
     }
-    .about-banner button {
-        font-size: xx-large;
+    .about-why-us {
+        width: 70%;
+        padding-bottom: 1rem;
+        margin: 0 auto;
+        margin-top: 2rem;
+        
+        padding-left: 1rem;
+    }
+    .about-why-us h2 {
+        margin-bottom: 2rem
+    }
+    .about-why-us br {
+        display: none;
     }
     
 }
 
 
-@media only screen and (max-width: 700px) {
-    .about-banner button {
-        padding: 1rem 0 3px 8px;
-    }
-    .about-text-div p {
+@media only screen and (max-width: 800px) {
+    .about-us-text-container p {
+        line-height: 19px;
         font-size: small;
     }
-    .about-heading {
-        font-size: 5vw;
-    }
-    .lifetime-warranty-btn {
+    
+    .about h5 {
+        margin-bottom: 1rem;
         font-size: x-small;
     }
+    .about h2 {
+        font-size: large;
+    }
+    
+    
 }
 
-@media only screen and (max-width: 500px) {
+
+
+@media only screen and (max-width: 600px) {
+    .about-banner, .services-banner {
+        font-size: x-large;
+    }
+   
+    .services {
+        background-position: center;
+    }
+    .about-us-text-container, .about-why-us {
+        width: 97%;
+    }
+    .about-us-text-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
     
-    .about-text-div p {
+}
+@media only screen and (max-width: 400px) {
+    .about h2 {
         font-size: medium;
     }
+    .about h3 {
+        font-size: small;
+    }
 }
-

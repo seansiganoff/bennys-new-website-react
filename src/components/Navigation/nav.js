@@ -75,7 +75,7 @@ const Nav = () => {
                         }
                     }}
                   >HOME</Link></motion.li>  
-                  <motion.li><Link onClick={closeMenu} to={'https://g.co/kgs/cWBZQGr'}
+                  <motion.li><Link onClick={closeMenu} to={'https://share.google/WKKwHT31rElqpxSKx'}
                     initial={{y:80,opacity:0}}
                     animate={{y:0, opacity:1}}
                     transition={{delay: 0}}
@@ -92,19 +92,7 @@ const Nav = () => {
                   
                     
 
-                    <motion.li><Link onClick={closeMenu} to={'/gallery'}
-                    initial={{y:80,opacity:0}}
-                    animate={{y:0, opacity:1}}
-                    transition={{delay:.0}}
-                    exit={{
-                      opacity:0,
-                      y:90,
-                        transition:{
-                          ease:"easeInOut",
-                          delay:0
-                        }
-                    }}
-                  >GALLERY</Link></motion.li>   
+                      
 
                   <motion.li><Link onClick={closeMenu} to={'/lifetime-warranty'}
                     initial={{y:80,opacity:0}}
@@ -119,6 +107,20 @@ const Nav = () => {
                         }
                     }}
                   >LIFETIME-WARRANTY</Link></motion.li>  
+
+                  <motion.li><Link onClick={closeMenu} to={'/gallery'}
+                    initial={{y:80,opacity:0}}
+                    animate={{y:0, opacity:1}}
+                    transition={{delay:.0}}
+                    exit={{
+                      opacity:0,
+                      y:90,
+                        transition:{
+                          ease:"easeInOut",
+                          delay:0
+                        }
+                    }}
+                  >GALLERY <p style={{fontSize: 'small'}}>See videos of the repair process</p></Link></motion.li> 
                 </ul>
                 
               

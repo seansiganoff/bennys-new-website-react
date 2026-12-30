@@ -22,12 +22,17 @@
 }
 
 .quick-quote-container p {
-    padding: 3rem 10px;
-    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.662), rgba(252, 168, 0, 0.667), rgba(255, 255, 255, 0.662));
+    padding: 3rem;
+    background-color: rgba(255, 0, 0, 0);
     font-size: medium;
     text-align: left;
     margin: 0 auto;
+    text-align: center;
     width: 70%;
+}
+
+.quick-quote-container p a:link, .quick-quote-container p a:visited {
+    color: black;
 }
 .quick-quote-container h4 {
     margin-top: 2rem;

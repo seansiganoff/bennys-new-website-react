@@ -2,9 +2,9 @@
 
 .reviews-section-container {
     width: 100%;
-    background-color: rgb(242, 242, 242);
+    background-image: linear-gradient(to bottom, rgb(255, 255, 255), rgb(221, 221, 221), rgb(151, 151, 151));
     display: block;
-    padding: 3rem 10px;
+    padding: 4rem 10px;
     margin: 0 auto;
     color: black;
     text-align: center;
@@ -91,28 +91,26 @@
     .google-logo {
         width: 250px;
     }
-}
-
-
-
-
-@media only screen and (max-width: 900px) {
     .reviews-box-container {
         display: block;
         width: 100%;
         
     }
-    
-    .reviews-section-container {
-        padding-bottom: 0;
-    }
     .reviews-box {
         width: 95%;
         margin: 1rem auto;
     }
-    
-
+    .reviews-section-container {
+        padding-bottom: 0;
+    }
+    .five-star-logo {
+        width: 100px;
+    }
 }
+
+
+
+
 
 
 @media only screen and (max-width: 600px) {
